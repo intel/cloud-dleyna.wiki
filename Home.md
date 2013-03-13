@@ -14,3 +14,5 @@ Commands for running the cloudeebus server from the cloud-dleyna main folder, tr
 ### [cloud-dleyna](http://01org.github.com/cloud-dleyna) DMP / DMC application.
 	cloudeebus.py -d -c ./js/lib/config/CREDENTIALS -w ./js/lib/config/WHITELIST
 
+### [cloud-dleyna](http://01org.github.com/cloud-dleyna/dmc/index.html?host=127.0.0.1&port=9000) mobile DMC application.
+	cloudeebus.py -d -c ./js/lib/config/CREDENTIALS -w ./js/lib/config/WHITELIST
