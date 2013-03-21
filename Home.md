@@ -6,12 +6,12 @@ Welcome to the cloud-dleyna wiki!
 ### [Media Renderer API Specification](http://01org.github.com/cloud-dleyna/mediarenderer.html)
 
 ### [dLeyna](https://01.org/dleyna/)
-dLeyna is an umbrella project, hosting a number of DLNA middleware components. Cloud-dleyna is implemented on top of the dLeyna [media-service-upnp DBus API](https://github.com/01org/media-service-upnp/blob/master/doc/API.txt) and the  dLeyna [renderer-service-upnp DBus API](https://github.com/01org/renderer-service-upnp/blob/master/doc/API.txt)
+dLeyna is an umbrella project, hosting a number of DLNA middleware components. Cloud-dleyna is implemented on top of the [dleyna-server DBus API](https://github.com/01org/dleyna-server/blob/master/doc/server/dbus/API.txt) and the  [dleyna-renderer DBus API](https://github.com/01org/dleyna-renderer/blob/master/doc/server/dbus/API.txt)
  
 
 ## Live demo
 Commands for running the cloudeebus server from the cloud-dleyna main folder, traces enabled:
-### [cloud-dleyna](http://01org.github.com/cloud-dleyna) DMP / DMC application.
+### [cloud-dleyna](http://01org.github.com/cloud-dleyna/index.html?host=127.0.0.1&port=9000) DMP / DMC application.
 	cloudeebus.py -d -c ./js/lib/config/CREDENTIALS -w ./js/lib/config/WHITELIST
 
 ### [cloud-dleyna](http://01org.github.com/cloud-dleyna/dmc/index.html?host=127.0.0.1&port=9000) mobile DMC application.
