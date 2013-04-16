@@ -10,7 +10,7 @@ dLeyna is an umbrella project, hosting a number of DLNA middleware components. C
  
 
 ## Live demo
-Commands for running the cloudeebus server from the cloud-dleyna main folder, traces enabled:
+Commands for running the [cloudeebus](https://github.com/01org/cloudeebus) server from the cloud-dleyna main folder, traces enabled:
 ### [cloud-dleyna](http://01org.github.com/cloud-dleyna/index.html?host=127.0.0.1&port=9000) DMP / DMC application.
 	cloudeebus.py -d -c ./js/lib/config/CREDENTIALS -w ./js/lib/config/WHITELIST
 
