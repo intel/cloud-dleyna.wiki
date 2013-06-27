@@ -1,6 +1,9 @@
 Welcome to the cloud-dleyna wiki!
 
 ## Documentation
+
+This is the documentation for the current implementation. See the [draft preview](wiki/Draft-preview) section for the upcoming API.
+
 ### [Media Content API Specification](http://01org.github.com/cloud-dleyna/mediacontent.html)
 ### [Media Server API Specification](http://01org.github.com/cloud-dleyna/mediaserver.html)
 ### [Media Renderer API Specification](http://01org.github.com/cloud-dleyna/mediarenderer.html)
